@@ -1,37 +1,20 @@
-<h1 align="center">AstonDiv1</h1>
+# Engineering meets software.
 
-<h3 align="center">
-Software developer focused on secure systems, software architecture, and privacy-oriented design.
-</h3>
+I'm an engineering student at Arts et Métiers in France, interested in mechanical design, robotics and software tools for engineering workflows.
 
----
+## What I work on
 
-## Profile
+- **Mechanical engineering:** CAD, parametric design and mechanical systems.
+- **Automation:** scripting repetitive engineering tasks and exploring the SOLIDWORKS API.
+- **Robotics and embedded systems:** Arduino, prototyping and hardware–software integration.
+- **Software:** Python, C/C++, and web development.
 
-Software developer focused on building reliable, secure, and well-structured applications.  
-Strong interest in system design, software engineering principles, and applied security concepts.
+## Open-source direction
 
-Work emphasizes clean architecture, maintainability, and controlled complexity.
+I'm interested in building practical, documented tools that make engineering workflows easier to reproduce, inspect and automate. My current focus is CAD automation and design-data validation.
 
----
-
-## Technical Skills
-
-- C / C++
-- Python
-- Java
-- JavaScript
-- Arduino
-- HTML / CSS
-- System design and software architecture
-- Applied cryptography fundamentals
+I value simple interfaces, reproducible examples, clear documentation and meaningful contributions.
 
 ---
 
-## Approach
-
-- Security and correctness by design  
-- Minimal and intentional dependencies  
-- Maintainable and predictable systems  
-- Clear separation of concerns  
-- User data control as a core principle 
+Based in France · Learning by building.
