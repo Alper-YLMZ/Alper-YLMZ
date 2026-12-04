@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+  <title id="title">Alper Yilmaz — Engineering and software</title>
+  <desc id="desc">Monochrome terminal-inspired header with a geometric mountain contour illustration.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#161b22"/>
+      <stop offset="1" stop-color="#090c10"/>
+    </linearGradient>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop stop-color="#b8c2cc" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#505a65" stop-opacity=".1"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="278" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="280" fill="url(#background)"/>
+    <rect width="1000" height="42" fill="#1c2128"/>
+    <path d="M0 42 H1000" stroke="#30363d"/>
+    <g fill="#69737e"><circle cx="23" cy="21" r="4"/><circle cx="38" cy="21" r="4"/><circle cx="53" cy="21" r="4"/></g>
+    <text x="500" y="26" text-anchor="middle" fill="#a2aab4" font-family="monospace" font-size="12">~/alper</text>
+    <text x="968" y="26" text-anchor="end" fill="#a2aab4" font-family="monospace" font-size="11">01 / PROFILE</text>
+    <g fill="none" stroke="url(#fade)" stroke-width="1.25" stroke-linejoin="round">
+      <path d="M493 228 L580 174 614 185 710 86 746 123 773 112 824 168 855 148 941 209 1000 190"/>
+      <path d="M491 240 L579 188 614 199 710 104 746 140 773 129 824 183 855 163 941 224 1000 205"/>
+      <path d="M487 252 L579 202 614 213 710 122 746 156 773 145 824 198 855 178 941 239 1000 220"/>
+      <path d="M483 264 L579 216 614 227 710 140 746 172 773 161 824 213 855 193 941 254 1000 235"/>
+      <path d="M478 276 L579 230 614 241 710 158 746 188 773 177 824 228 855 208 941 269 1000 250"/>
+      <path d="M579 174 L579 230 M614 185 V241 M710 86 V158 M746 123 V188 M773 112 V177 M824 168 V228 M855 148 V208 M941 209 V269" stroke-opacity=".25"/>
+    </g>
+    <path d="M710 72 V100 M696 86 H724" stroke="#b8c2cc" stroke-width=".8" opacity=".8"/>
+    <g font-family="monospace">
+      <text x="42" y="91" fill="#a2aab4" font-size="12" letter-spacing="3">ENGINEERING / SOFTWARE</text>
+      <text x="40" y="153" fill="#f0f3f6" font-size="48" font-weight="700" letter-spacing="-2">Alper Yilmaz</text>
+      <text x="42" y="187" fill="#a2aab4" font-size="16">Arts et Métiers, France</text>
+      <path d="M42 216 H390" stroke="#343c46"/>
+      <text x="42" y="241" fill="#d0d6dd" font-size="13">AI · Robotics · Mechanical systems</text>
+      <rect x="42" y="257" width="8" height="3" rx="1" fill="#b8c2cc"/>
+    </g>
+    <text x="968" y="265" text-anchor="end" fill="#a2aab4" font-family="monospace" font-size="10">FIG. 01 — CONTOURS</text>
+  </g>
+  <rect x="1" y="1" width="998" height="278" rx="14" fill="none" stroke="#30363d"/>
+</svg>
