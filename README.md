@@ -1,5 +1,14 @@
-# Hi, I'm Alper.
+<img src="./assets/profile.svg" width="100%" alt="Alper Yilmaz — Engineering and software. Arts et Métiers, France." />
 
-I'm studying engineering at Arts et Métiers in France. I enjoy mechanical design, robotics and writing software for things I want to automate.
+```text
+$ whoami
+```
 
-Most of my repositories are personal projects and experiments. I'm currently learning more about CAD APIs, embedded systems and mechanical design.
+Engineering student at Arts et Métiers. I enjoy building tools, exploring
+mechanical systems and figuring out how things work.
+
+```text
+$ interests
+```
+
+Local AI · Robotics · CAD automation · Open source
