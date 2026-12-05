@@ -19,3 +19,12 @@ Logos identify tools used in this profile. They remain the property of their res
 - Git: https://github.com/simple-icons/simple-icons/blob/HEAD/icons/git.svg (blob 06fb4e0d9884ae6891e506395fbed2f1bbd07c9c)
 - GitHub: https://github.com/simple-icons/simple-icons/blob/HEAD/icons/github.svg (blob 538ec5bf2a9a5724899daf728577cd0b8beaae90)
 - VS Code: https://github.com/devicons/devicon/blob/HEAD/icons/vscode/vscode-original.svg (blob b9a5693a952ab698fae8b49fa5dde2c27cc1b83a)
+
+## Repository license notices
+
+These notices describe the upstream repositories, not a blanket license for their individual brand marks. Brand names and logos remain subject to the applicable owners' trademark and usage guidelines.
+
+- Simple Icons: [CC0 1.0 repository license](https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md); see its [icon-specific license and trademark disclaimer](https://github.com/simple-icons/simple-icons/blob/HEAD/DISCLAIMER.md).
+- Dashboard Icons: [Apache 2.0](./licenses/dashboard-icons.txt). The embedded icons have been resized and adapted for the toolkit SVG.
+- Devicon: [MIT](./licenses/devicon.txt).
+- thesvg (Fusion 360): [upstream license and exceptions](https://github.com/GLINCKER/thesvg/blob/HEAD/LICENSE). The upstream license distinguishes the brand-icon collection from site and UI graphics; this notice does not establish a separate license for the Fusion trademark.
